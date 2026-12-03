@@ -8,7 +8,19 @@ The purpose of this project is to allow introspection of the tickle repo.
 * INSTANCE is used to indicate which environment the service is deployed to making it easier to see if you are on staging or production.
 
 ### API
-The restful services in this project is only meant to be used by the GUI.
+The service only exposes the REST API under `/api`. The root page (`/`) is a static page
+linking to Introspect, which replaces the old GUI.
+
+### GUI (disabled)
+The old React GUI is no longer built or served, but the code is kept in
+`tickle-repo-introspect-gui` in case it is needed again. To bring it back:
+
+1. Add `<module>tickle-repo-introspect-gui</module>` back to `<modules>` in the root `pom.xml`.
+2. Add the `tickle-repo-introspect-gui` dependency (version `${project.version}`) back to
+   `tickle-repo-introspect-api/pom.xml`.
+3. Move `tickle-repo-introspect-gui/webapp/index.html` back to
+   `tickle-repo-introspect-api/src/main/webapp/index.html` (replacing the landing page), and copy
+   `tickle-repo-introspect-gui/development/tickle-repo-introspect.css` next to it.
 
 ### Development
 **Requirements**
@@ -29,7 +41,7 @@ To start a local instance, docker is required.
 ./clean && ./build && ./test && ./validate && INSTANCE="..." ./start
 ```
 
-**Web development**
+**Web development** (only relevant if the GUI is re-enabled)
 When using IntelliJ webpack can be used to create a live development web page.
 
 Go to Configurations and add an npm template.

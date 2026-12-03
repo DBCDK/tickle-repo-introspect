@@ -20,7 +20,8 @@
 
     <modules>
         <module>tickle-repo-introspect-api</module>
-        <module>tickle-repo-introspect-gui</module>
+        <!-- The GUI is no longer built or served. The code is kept in
+             tickle-repo-introspect-gui in case it is needed again; see README. -->
     </modules>
 
     <properties>

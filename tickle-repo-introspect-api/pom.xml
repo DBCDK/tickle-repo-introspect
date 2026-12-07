@@ -19,11 +19,6 @@
     <dependencies>
         <dependency>
             <groupId>dk.dbc</groupId>
-            <artifactId>tickle-repo-introspect-gui</artifactId>
-            <version>${project.version}</version>
-        </dependency>
-        <dependency>
-            <groupId>dk.dbc</groupId>
             <artifactId>stopwatch</artifactId>
         </dependency>
         <dependency>
